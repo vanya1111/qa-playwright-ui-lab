@@ -1,0 +1,15 @@
+{
+  "name": "qa-playwright-ui-lab",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №7. Складні сценарії взаємодії з інтерфейсом (Playwright)",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
